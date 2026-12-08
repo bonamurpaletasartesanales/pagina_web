@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonamûr - Historias de Amor | Convertimos Postres en Paleta</title>
+  
+  <!-- Tipografías: Fredoka y Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="chat/widget.css">
+</head>
+<body>
+
+  <!-- ========================================================
+       BARRA DE NAVEGACIÓN SUPERIOR (HEADER)
+       ======================================================== -->
+  <header class="header">
+    <div class="header-container">
+      
+      <!-- Logo Bonamûr (assets/images/logo.png) -->
+      <a href="index.html" class="logo-link" aria-label="Bonamûr Inicio">
+        <img src="assets/images/logo.png" alt="Historias Bonamûr de Amor" class="logo-img">
+      </a>
+
+      <!-- Menú de navegación central (sin 'Productos' ni 'Negocios') -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Inicio</a></li>
+          <li><a href="quienes-somos.html" class="nav-link">Conócenos</a></li>
+          <li><a href="encuentranos.html" class="nav-link">Encuéntranos</a></li>
+          <li><a href="#eventos" class="nav-link">Eventos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acción derecha: Espacio reservado para tu SVG & Menú móvil -->
+      <div class="header-action">
+        <!-- ESPACIO RESERVADO PARA TU SVG (pega aquí tu SVG cuando lo tengas) -->
+        <div class="header-svg-slot" id="headerSvgSlot" aria-label="Espacio para SVG">
+          <!-- PEGA AQUÍ TU SVG -->
+        </div>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Menú desplegable para móviles (sin 'Productos' ni 'Negocios') -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-list">
+        <li><a href="index.html" class="mobile-link">Inicio</a></li>
+        <li><a href="quienes-somos.html" class="mobile-link">Conócenos</a></li>
+        <li><a href="encuentranos.html" class="mobile-link">Encuéntranos</a></li>
+        <li><a href="#eventos" class="mobile-link">Eventos</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- ========================================================
+       1. SECCIÓN HERO (TAL CUAL LA IMAGEN)
+       ======================================================== -->
+  <main class="hero-section">
+    <!-- Imagen VIDEOIMG.png de fondo limpia -->
+    <div class="hero-bg-layer">
+      <img src="assets/images/VIDEOIMG.png" alt="Paletas artesanales Bonamûr" class="hero-bg-media" id="heroMedia">
+    </div>
+
+    <!-- Textos y botón 'Conócenos' sobrepuestos -->
+    <div class="hero-content-layer">
+      <div class="hero-text-box">
+        <h1 class="hero-title">
+          CONVERTIMOS POSTRES<br>
+          EN PALETA
+        </h1>
+        <a href="quienes-somos.html" class="btn btn-pill btn-hero">Conócenos</a>
+      </div>
+    </div>
+  </main>
+
+
+  <!-- ========================================================
+       2. SECCIÓN: LAS MÁS TOP (CARRUSEL INFINITO DE CÍRCULOS DE COLORES)
+       ======================================================== -->
+  <section class="section-top" id="topSection">
+    
+    <!-- Título de la sección -->
+    <h2 class="section-top-title">LAS MÁS TOP</h2>
+
+    <!-- Carrusel infinito bidireccional con círculos de colores -->
+    <div class="carousel-wrapper">
+      
+      <!-- Flecha Anterior -->
+      <button class="carousel-arrow prev-arrow" id="prevBtn" aria-label="Anterior">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <!-- Ventana visible del carrusel -->
+      <div class="carousel-viewport" id="carouselViewport">
+        <div class="carousel-track" id="carouselTrack">
+          
+          <!-- SET 1 -->
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-rosa"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+
+          <!-- SET 2 -->
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-rosa"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+
+          <!-- SET 3 (Centro inicial) -->
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-rosa"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+
+          <!-- SET 4 -->
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-rosa"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+
+          <!-- SET 5 -->
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-rosa"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+
+          <!-- SET 6 -->
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-rosa"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-menta"></div></div>
+          <div class="carousel-item"><div class="color-circle circle-vino"></div></div>
+
+        </div>
+      </div>
+
+      <!-- Flecha Siguiente -->
+      <button class="carousel-arrow next-arrow" id="nextBtn" aria-label="Siguiente">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- Botón inferior: Ver todos los sabores -->
+    <div class="top-btn-wrapper">
+      <a href="#sabores" class="btn-ver-sabores">Ver todos los sabores</a>
+    </div>
+
+  </section>
+
+  <!-- Script interactivo con carrusel infinito bidireccional -->
+  <script src="assets/js/app.js"></script>
+  <script src="chat/widget.js"></script>
+</body>
+</html>

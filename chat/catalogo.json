@@ -1,0 +1,190 @@
+{
+  "marca": {
+    "nombre": "Bonamûr",
+    "frase": "Convertimos postres en paleta",
+    "fundadora": "Jimena Ruiz Hurtado",
+    "descripcion": "Paletas artesanales. Negocio familiar de herencia bogotana."
+  },
+  "domicilio": {
+    "disponible": true,
+    "detalle": "Hay caja a domicilio. Precio, cobertura y tiempos no están en este catálogo: los confirma un asesor."
+  },
+  "nota": "Fuente única del chat. Sabores: los 5 de Las más top en el sitio. Aliados: las 6 fichas de Encuéntranos, con la dirección escrita en la página y la coordenada del mapa embebido. No hay precios, ingredientes ni horarios.",
+  "sabores": [
+    {
+      "id": "selva-negra",
+      "nombre": "Selva Negra",
+      "dulzor": "medio-alto",
+      "acidez": "baja",
+      "cremosidad": "alta",
+      "postre": "torta Selva Negra clásica (cacao y cereza)",
+      "lactosa": true,
+      "masVendida": true
+    },
+    {
+      "id": "queso",
+      "nombre": "Queso",
+      "dulzor": "medio",
+      "acidez": "baja",
+      "cremosidad": "alta",
+      "postre": "postre tradicional bogotano de queso con bocadillo",
+      "lactosa": true,
+      "masVendida": true
+    },
+    {
+      "id": "pina",
+      "nombre": "Piña",
+      "dulzor": "medio",
+      "acidez": "media-alta",
+      "cremosidad": "baja",
+      "postre": "postre frutal refrescante de piña colada / piña natural",
+      "lactosa": false,
+      "masVendida": false
+    },
+    {
+      "id": "frutos-rojos",
+      "nombre": "Frutos Rojos",
+      "dulzor": "medio-bajo",
+      "acidez": "media-alta",
+      "cremosidad": "media",
+      "postre": "coulis y cheesecake de frutos rojos",
+      "lactosa": false,
+      "masVendida": false
+    },
+    {
+      "id": "lulada",
+      "nombre": "Lulada",
+      "dulzor": "bajo",
+      "acidez": "alta",
+      "cremosidad": "baja",
+      "postre": "lulada colombiana tradicional, fresca y cítrica",
+      "lactosa": false,
+      "masVendida": false
+    }
+  ],
+  "aliados": [
+    {
+      "id": "laurel",
+      "nombre": "Laurel Restaurante & Panadería",
+      "nombreCorto": "Laurel",
+      "direccion": "Km 7 vía La Calera, La Calera",
+      "zona": "La Calera",
+      "ciudad": "La Calera",
+      "instagram": "@lauurel.co",
+      "lat": 4.661456933022888,
+      "lng": -74.00799246262667,
+      "aliases": ["laurel", "laurel restaurante", "la calera", "calera", "via la calera"]
+    },
+    {
+      "id": "coyote",
+      "nombre": "Coyote Restaurante",
+      "nombreCorto": "Coyote",
+      "direccion": "Cl 17 Sur #12C - 41, Ciudad Jardín, Bogotá",
+      "zona": "Ciudad Jardín",
+      "ciudad": "Bogotá",
+      "instagram": "@coyote.bogota",
+      "lat": 4.582174221796683,
+      "lng": -74.09710728012877,
+      "aliases": ["coyote", "coyote restaurante", "ciudad jardin", "ciudad jardín"]
+    },
+    {
+      "id": "casona",
+      "nombre": "Restaurante La Casona de Luis",
+      "nombreCorto": "La Casona de Luis",
+      "direccion": "Av Cra 7 # 230 - 50, Zona norte Bogotá",
+      "zona": "Zona norte",
+      "ciudad": "Bogotá",
+      "instagram": "@lacasonadeluis",
+      "lat": 4.807198337730379,
+      "lng": -74.02989485034985,
+      "aliases": ["casona", "la casona", "la casona de luis", "casona de luis", "zona norte", "autopista norte", "calle 230"]
+    },
+    {
+      "id": "mi-finca",
+      "nombre": "Mi Finca Restaurante Paisa",
+      "nombreCorto": "Mi Finca",
+      "direccion": "V. Sta. Cruz, La Aldea, Tenjo, Cundinamarca",
+      "zona": "Tenjo",
+      "ciudad": "Tenjo",
+      "instagram": "@mifincarestaurante",
+      "lat": 4.81475625389958,
+      "lng": -74.13281839827158,
+      "aliases": ["mi finca", "mifinca", "tenjo", "la aldea", "santa cruz del triunfo", "vereda santa cruz"]
+    },
+    {
+      "id": "mao",
+      "nombre": "Mao Res Parrilla",
+      "nombreCorto": "Mao Res",
+      "direccion": "Cl 17 Sur #12C - 41, Polo, Bogotá",
+      "zona": "Polo",
+      "ciudad": "Bogotá",
+      "instagram": "@mao.res_parrilla",
+      "lat": 4.672606324829143,
+      "lng": -74.06306496452267,
+      "aliases": ["mao", "mao res", "mao res parrilla", "polo", "polo club"]
+    },
+    {
+      "id": "de-la-loma",
+      "nombre": "De la Loma Restaurante",
+      "nombreCorto": "De la Loma",
+      "direccion": "Cl. 30 #5-16, La Macarena, Bogotá",
+      "zona": "La Macarena",
+      "ciudad": "Bogotá",
+      "instagram": "@delaloma__",
+      "lat": 4.615898881043872,
+      "lng": -74.06678421595267,
+      "aliases": ["de la loma", "la macarena", "macarena"]
+    }
+  ],
+  "lugaresSinAliado": [
+    { "nombre": "Chapinero", "lat": 4.6486, "lng": -74.0628, "aliases": ["chapinero", "chapinero alto", "chapinero central"] },
+    { "nombre": "Usaquén", "lat": 4.711, "lng": -74.0308, "aliases": ["usaquen", "santa barbara", "cedritos", "el country"] },
+    { "nombre": "Suba", "lat": 4.741, "lng": -74.084, "aliases": ["suba", "niza", "colina campestre"] },
+    { "nombre": "Kennedy", "lat": 4.629, "lng": -74.153, "aliases": ["kennedy", "tintal", "castilla kennedy"] },
+    { "nombre": "Fontibón", "lat": 4.678, "lng": -74.142, "aliases": ["fontibon", "fontibón", "modelia", "hayuelos"] },
+    { "nombre": "Engativá", "lat": 4.705, "lng": -74.108, "aliases": ["engativa", "engativá", "minuto de dios", "alamos", "álamos"] },
+    { "nombre": "Parque Simón Bolívar", "lat": 4.6581, "lng": -74.0938, "aliases": ["simon bolivar", "simón bolívar", "parque simon bolivar", "parque simón bolívar"] },
+    { "nombre": "Teusaquillo", "lat": 4.631, "lng": -74.084, "aliases": ["teusaquillo", "galerias", "galerías", "palermo", "la soledad", "tequendama"] },
+    { "nombre": "Santa Fe", "lat": 4.609, "lng": -74.07, "aliases": ["santa fe", "las nieves"] },
+    { "nombre": "La Candelaria", "lat": 4.597, "lng": -74.075, "aliases": ["la candelaria", "candelaria", "el centro", "centro de bogota", "centro historico"] },
+    { "nombre": "Ciudad Bolívar", "lat": 4.536, "lng": -74.142, "aliases": ["ciudad bolivar", "ciudad bolívar"] },
+    { "nombre": "Bosa", "lat": 4.618, "lng": -74.19, "aliases": ["bosa"] },
+    { "nombre": "Rafael Uribe Uribe", "lat": 4.572, "lng": -74.104, "aliases": ["rafael uribe", "diana turbay", "quiroga"] },
+    { "nombre": "San Cristóbal", "lat": 4.557, "lng": -74.084, "aliases": ["san cristobal", "san cristóbal", "20 de julio"] },
+    { "nombre": "Tunjuelito", "lat": 4.582, "lng": -74.131, "aliases": ["tunjuelito", "venecia"] },
+    { "nombre": "Puente Aranda", "lat": 4.616, "lng": -74.112, "aliases": ["puente aranda", "salitre", "ciudad salitre"] },
+    { "nombre": "Barrios Unidos", "lat": 4.67, "lng": -74.078, "aliases": ["barrios unidos", "siete de agosto", "7 de agosto"] },
+    { "nombre": "Los Mártires", "lat": 4.608, "lng": -74.091, "aliases": ["los martires", "los mártires", "paloquemao"] },
+    { "nombre": "Antonio Nariño", "lat": 4.589, "lng": -74.1, "aliases": ["antonio narino", "antonio nariño", "restrepo"] },
+    { "nombre": "Chicó", "lat": 4.676, "lng": -74.048, "aliases": ["chico", "chicó", "el chico", "zona t", "zona g", "parque de la 93", "parque 93"] },
+    { "nombre": "Rosales", "lat": 4.655, "lng": -74.055, "aliases": ["rosales"] },
+    { "nombre": "Chía", "lat": 4.861, "lng": -74.059, "aliases": ["chia", "chía"] },
+    { "nombre": "Cajicá", "lat": 4.919, "lng": -74.028, "aliases": ["cajica", "cajicá"] },
+    { "nombre": "Cota", "lat": 4.809, "lng": -74.098, "aliases": ["cota"] },
+    { "nombre": "Tabio", "lat": 4.916, "lng": -74.098, "aliases": ["tabio"] },
+    { "nombre": "Soacha", "lat": 4.579, "lng": -74.217, "aliases": ["soacha"] },
+    { "nombre": "Zipaquirá", "lat": 5.025, "lng": -74.001, "aliases": ["zipaquira", "zipaquirá"] },
+    { "nombre": "Sopó", "lat": 4.908, "lng": -73.941, "aliases": ["sopo", "sopó"] },
+    { "nombre": "Tocancipá", "lat": 4.965, "lng": -73.913, "aliases": ["tocancipa", "tocancipá"] },
+    { "nombre": "Madrid", "lat": 4.732, "lng": -74.264, "aliases": ["madrid cundinamarca", "madrid"] },
+    { "nombre": "Mosquera", "lat": 4.706, "lng": -74.23, "aliases": ["mosquera"] },
+    { "nombre": "Funza", "lat": 4.717, "lng": -74.212, "aliases": ["funza"] },
+    { "nombre": "Facatativá", "lat": 4.815, "lng": -74.355, "aliases": ["facatativa", "facatativá"] },
+    { "nombre": "Fusagasugá", "lat": 4.337, "lng": -74.364, "aliases": ["fusagasuga", "fusagasugá"] },
+    { "nombre": "Girardot", "lat": 4.301, "lng": -74.803, "aliases": ["girardot"] },
+    { "nombre": "Medellín", "lat": 6.2442, "lng": -75.5812, "aliases": ["medellin", "medellín"] },
+    { "nombre": "Cali", "lat": 3.4516, "lng": -76.532, "aliases": ["cali"] },
+    { "nombre": "Barranquilla", "lat": 10.9685, "lng": -74.7813, "aliases": ["barranquilla"] },
+    { "nombre": "Cartagena", "lat": 10.391, "lng": -75.4794, "aliases": ["cartagena"] },
+    { "nombre": "Bucaramanga", "lat": 7.1193, "lng": -73.1227, "aliases": ["bucaramanga"] },
+    { "nombre": "Pereira", "lat": 4.8133, "lng": -75.6961, "aliases": ["pereira"] },
+    { "nombre": "Manizales", "lat": 5.0703, "lng": -75.5138, "aliases": ["manizales"] },
+    { "nombre": "Santa Marta", "lat": 11.2408, "lng": -74.199, "aliases": ["santa marta"] },
+    { "nombre": "Villavicencio", "lat": 4.142, "lng": -73.6266, "aliases": ["villavicencio"] },
+    { "nombre": "Ibagué", "lat": 4.4389, "lng": -75.2322, "aliases": ["ibague", "ibagué"] },
+    { "nombre": "Tunja", "lat": 5.5353, "lng": -73.3678, "aliases": ["tunja"] }
+  ],
+  "asesor": {
+    "whatsapp": ""
+  }
+}

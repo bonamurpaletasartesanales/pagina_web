@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonamûr - ¿Quiénes Somos? | Historias de Amor</title>
+  
+  <!-- Tipografías: Fredoka, Montserrat y Playfair Display (para el logo editorial de El Espectador) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="chat/widget.css">
+</head>
+<body>
+
+  <!-- ========================================================
+       BARRA DE NAVEGACIÓN SUPERIOR (HEADER)
+       ======================================================== -->
+  <header class="header">
+    <div class="header-container">
+      
+      <!-- Logo Bonamûr (assets/images/logo.png) -->
+      <a href="index.html" class="logo-link" aria-label="Bonamûr Inicio">
+        <img src="assets/images/logo.png" alt="Historias Bonamûr de Amor" class="logo-img">
+      </a>
+
+      <!-- Menú de navegación central (sin 'Productos' ni 'Negocios') -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="quienes-somos.html" class="nav-link active">Conócenos</a></li>
+          <li><a href="encuentranos.html" class="nav-link">Encuéntranos</a></li>
+          <li><a href="index.html#eventos" class="nav-link">Eventos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acción derecha: Espacio reservado para tu SVG & Menú móvil -->
+      <div class="header-action">
+        <div class="header-svg-slot" id="headerSvgSlot" aria-label="Espacio para SVG">
+          <!-- PEGA AQUÍ TU SVG -->
+        </div>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Menú desplegable para móviles (sin 'Productos' ni 'Negocios') -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-list">
+        <li><a href="index.html" class="mobile-link">Inicio</a></li>
+        <li><a href="quienes-somos.html" class="mobile-link">Conócenos</a></li>
+        <li><a href="encuentranos.html" class="mobile-link">Encuéntranos</a></li>
+        <li><a href="index.html#eventos" class="mobile-link">Eventos</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- ========================================================
+       1. SECCIÓN PRINCIPAL: ¿QUIÉNES SOMOS? (BANNER CORTO)
+       ======================================================== -->
+  <main class="about-section">
+    <div class="about-bg">
+      <img src="assets/images/Quienes Somos.png" alt="Paletas artesanales Bonamûr" class="about-bg-img">
+    </div>
+
+    <div class="about-text-box">
+      <h1 class="about-title">¿QUIÉNES SOMOS?</h1>
+      <p class="about-text">
+        Lorem ipsum dolor sit amet, consectetur
+      </p>
+    </div>
+  </main>
+
+
+  <!-- ========================================================
+       2. SECCIÓN: HOLA, SOY JIMENA
+       ======================================================== -->
+  <section class="jimena-section">
+    <div class="jimena-container">
+      
+      <div class="jimena-content">
+        <h2 class="jimena-title">HOLA, SOY JIMENA</h2>
+        <p class="jimena-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, nostrud exercitation ullamco laboris
+        </p>
+      </div>
+
+      <div class="jimena-photo-box">
+        <img src="assets/images/jimena.png" alt="Jimena - Fundadora de Bonamûr" class="jimena-photo">
+      </div>
+
+    </div>
+
+    <!-- Onda decorativa verde menta en la base -->
+    <div class="jimena-wave-wrapper">
+      <img src="assets/images/decoraciones/onda-verde.png" alt="Decoración onda verde" class="jimena-wave-img">
+    </div>
+  </section>
+
+
+  <!-- ========================================================
+       3. SECCIÓN: NUESTRA HISTORIA CONTADA POR EL ESPECTADOR
+       (ABAJO DE HOLA, SOY JIMENA)
+       ======================================================== -->
+  <section class="espectador-section">
+    <div class="espectador-container">
+      
+      <!-- Encabezado editorial con logo oficial de El Espectador -->
+      <div class="espectador-header">
+        <span class="espectador-pretitle">Nuestra historia contada por</span>
+        <div class="espectador-logo-box">
+          <img src="assets/images/EE-logo.svg" alt="El Espectador" class="espectador-logo-svg">
+        </div>
+      </div>
+
+      <!-- Contenido en dos columnas -->
+      <div class="espectador-grid">
+        
+        <!-- Columna Izquierda: Tarjeta / Resumen del artículo -->
+        <article class="espectador-article-card">
+          <div class="espectador-border-line"></div>
+          <div class="espectador-card-body">
+            <span class="espectador-breadcrumb">Home &gt; Economía &gt; Emprendimiento y Liderazgo</span>
+            <h3 class="espectador-headline">“Convertimos postres en paleta”: la receta de un negocio con herencia bogotana</h3>
+            <p class="espectador-summary">
+              El emprendimiento que ha sido reconocido en festivales gastronómicos, ya está en más de 60 puntos de venta, producen unas 8.000 unidades al mes, tiene una utilidad neta del 30% y un crecimiento anual del 15%.
+            </p>
+            <div class="espectador-img-wrapper">
+              <img src="assets/images/jimena-evento.jpg" alt="Jimena Ruiz Hurtado en El Espectador" class="espectador-photo">
+            </div>
+          </div>
+        </article>
+
+        <!-- Columna Derecha: Texto y Enlace a la nota completa -->
+        <div class="espectador-description-col">
+          <p class="espectador-desc-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, nostrud exercitation ullamco laboris
+          </p>
+          <div class="espectador-cta-wrapper">
+            <a href="https://www.elespectador.com/economia/emprendimiento-y-liderazgo/convertimos-postres-en-paleta-la-receta-de-un-negocio-con-herencia-bogotana/?utm_source=interno&amp;utm_medium=boton&amp;utm_campaign=share_content&amp;utm_content=boton_copiar_articulos/?utm_source=interno&amp;utm_medium=boton&amp;utm_campaign=share_notas&amp;utm_content=boton_whatsapp_share_notas" target="_blank" rel="noopener noreferrer" class="espectador-link">
+              Lee la nota completa <span class="arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========================================================
+       4. SECCIÓN: UN NEGOCIO FAMILIAR
+       (ABAJO DE EL ESPECTADOR)
+       ======================================================== -->
+  <section class="familia-section" id="familia">
+    <div class="familia-grid">
+      
+      <!-- Columna Izquierda: Textos perfectamente centrados sobre fondo rosado -->
+      <div class="familia-content-wrapper">
+        <div class="familia-content">
+          <h2 class="familia-title">UN NEGOCIO FAMILIAR</h2>
+          <p class="familia-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+          </p>
+          <p class="familia-text">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam
+          </p>
+        </div>
+      </div>
+
+      <!-- Columna Derecha: Fotografía histórica en blanco y negro (35% ancho) -->
+      <div class="familia-photo-box">
+        <img src="assets/images/negocio-familiar.jpg" alt="Un Negocio Familiar - Historia Bonamûr" class="familia-photo">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Script interactivo con funcionalidad del menú móvil -->
+  <script src="assets/js/app.js"></script>
+  <script src="chat/widget.js"></script>
+</body>
+</html>

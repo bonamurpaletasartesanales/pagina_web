@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonamûr - Encuéntranos | Conoce la Ruta Bonamûr</title>
+  
+  <!-- Tipografías: Fredoka y Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="chat/widget.css">
+</head>
+<body>
+
+  <!-- ========================================================
+       BARRA DE NAVEGACIÓN SUPERIOR (HEADER)
+       ======================================================== -->
+  <header class="header">
+    <div class="header-container">
+      
+      <!-- Logo Bonamûr (assets/images/logo.png) -->
+      <a href="index.html" class="logo-link" aria-label="Bonamûr Inicio">
+        <img src="assets/images/logo.png" alt="Historias Bonamûr de Amor" class="logo-img">
+      </a>
+
+      <!-- Menú de navegación central (sin 'Productos' ni 'Negocios') -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="quienes-somos.html" class="nav-link">Conócenos</a></li>
+          <li><a href="encuentranos.html" class="nav-link active">Encuéntranos</a></li>
+          <li><a href="index.html#eventos" class="nav-link">Eventos</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acción derecha: Espacio reservado para tu SVG & Menú móvil -->
+      <div class="header-action">
+        <div class="header-svg-slot" id="headerSvgSlot" aria-label="Espacio para SVG">
+          <!-- PEGA AQUÍ TU SVG -->
+        </div>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Menú desplegable para móviles (sin 'Productos' ni 'Negocios') -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-list">
+        <li><a href="index.html" class="mobile-link">Inicio</a></li>
+        <li><a href="quienes-somos.html" class="mobile-link">Conócenos</a></li>
+        <li><a href="encuentranos.html" class="mobile-link">Encuéntranos</a></li>
+        <li><a href="index.html#eventos" class="mobile-link">Eventos</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- ========================================================
+       1. SECCIÓN PRINCIPAL: BANNER ENCUÉNTRANOS (Encuentranos.png)
+       ======================================================== -->
+  <main class="about-section">
+    <div class="about-bg">
+      <img src="assets/images/Encuentranos.png" alt="Puntos de Venta Bonamûr" class="about-bg-img">
+    </div>
+
+    <div class="about-text-box">
+      <h1 class="about-title">ENCUÉNTRANOS</h1>
+      <p class="about-text">
+        Descubre todos nuestros puntos de venta
+      </p>
+    </div>
+  </main>
+
+
+  <!-- ========================================================
+       2. SECCIÓN: CONOCE LA RUTA BONAMUR (MAPA DE PUNTOS)
+       ======================================================== -->
+  <section class="ruta-section" id="ruta">
+    <div class="ruta-container">
+      
+      <!-- Columna Izquierda: Título y Descripción -->
+      <div class="ruta-content">
+        <h2 class="ruta-title">CONOCE LA RUTA BONAMUR</h2>
+        <p class="ruta-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, nostrud exercitation ullamco laboris. Lorem ipsum dolor sit amet, consectetur
+        </p>
+      </div>
+
+      <!-- Columna Derecha: Mapa / Puntos de venta con estructura lista para Google Maps -->
+      <div class="ruta-map-column">
+        <div class="ruta-map-wrapper">
+          <!-- Gráfico actual de puntos de venta -->
+          <img src="assets/images/mapa-ruta-bonamur.png" alt="Mapa de puntos de venta Bonamûr" class="ruta-map-img">
+
+          <!-- 
+            ========================================================================
+            ESTRUCTURA PREPARADA PARA GOOGLE MAPS INTERACTIVO
+            Para activar tu mapa personalizado con solo tus ubicaciones:
+            1. En Google My Maps (mymaps.google.com) crea tu mapa con tus pines.
+            2. Haz clic en "Compartir" -> "Público", luego en Menú (3 puntos) -> "Insertar en mi sitio".
+            3. Pega el código <iframe> dentro del contenedor de abajo y quita style="display:none;"
+            ========================================================================
+          -->
+          <div class="ruta-map-embed" id="interactiveMapContainer" style="display: none;">
+            <!-- Pega aquí tu iframe de Google Maps cuando lo tengas listo:
+            <iframe src="https://www.google.com/maps/d/embed?mid=TU_MAPA_ID" width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========================================================
+       3. SECCIÓN: ALIADOS (PUNTOS EN GOOGLE MAPS)
+       ======================================================== -->
+  <section class="aliados-section" id="aliados">
+    <div class="aliados-container">
+      
+      <!-- Título de sección -->
+      <div class="aliados-header">
+        <h2 class="aliados-title">Aliados</h2>
+        <p class="aliados-subtitle">Encuentra nuestras paletas artesanales en estos puntos aliados</p>
+      </div>
+
+      <!-- Cuadrícula de Aliados con Google Maps interactivo -->
+      <div class="aliados-maps-grid">
+        
+
+
+
+
+
+                <!-- Aliados maps -->
+
+
+        
+        <!-- 1. Laurel Restaurante & Panadería -->
+        <article class="aliado-map-card">
+          <div class="aliado-card-header">
+            <div class="aliado-title-group">
+              <h3 class="aliado-name">Laurel Restaurante &amp; Panadería</h3>
+              <p class="aliado-address">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pin-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Km 7 vía La Calera, La Calera
+              </p>
+            </div>
+            <a href="https://www.instagram.com/lauurel.co/" target="_blank" rel="noopener noreferrer" class="aliado-ig-pill" aria-label="Instagram de Laurel">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@lauurel.co</span>
+            </a>
+          </div>
+          
+          <div class="aliado-map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2sco!4v1795296244553!5m2!1ses-419!2sco!6m8!1m7!1s_xzpH33x5Q9w-4KD-AgocA!2m2!1d4.661456933022888!2d-74.00799246262667!3f243.72403!4f0!5f0.7820865974627469" width="100%" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </article>
+
+        <!-- 2. Coyote Restaurante -->
+        <article class="aliado-map-card">
+          <div class="aliado-card-header">
+            <div class="aliado-title-group">
+              <h3 class="aliado-name">Coyote Restaurante</h3>
+              <p class="aliado-address">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pin-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Cl 17 Sur #12C - 41, Ciudad Jardín, Bogotá
+              </p>
+            </div>
+            <a href="https://www.instagram.com/coyote.bogota/" target="_blank" rel="noopener noreferrer" class="aliado-ig-pill" aria-label="Instagram de Coyote">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@coyote.bogota</span>
+            </a>
+          </div>
+          
+          <div class="aliado-map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2sco!4v1795296528534!5m2!1ses-419!2sco!6m8!1m7!1sOzAcc2tQAoXcOpJhfDNcGg!2m2!1d4.582174221796683!2d-74.09710728012877!3f204.69666!4f0!5f0.7820865974627469" width="100%" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </article>
+
+        <!-- 3. Restaurante La Casona de Luis -->
+        <article class="aliado-map-card">
+          <div class="aliado-card-header">
+            <div class="aliado-title-group">
+              <h3 class="aliado-name">Restaurante La Casona de Luis</h3>
+              <p class="aliado-address">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pin-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Av Cra 7 # 230 - 50, Zona norte Bogotá
+              </p>
+            </div>
+            <a href="https://www.instagram.com/lacasonadeluis/" target="_blank" rel="noopener noreferrer" class="aliado-ig-pill" aria-label="Instagram de La Casona de Luis">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@lacasonadeluis</span>
+            </a>
+          </div>
+          
+          <div class="aliado-map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2sco!4v1795296555192!5m2!1ses-419!2sco!6m8!1m7!1sE9HZCU1SnGA3bJ1fi9GQUQ!2m2!1d4.807198337730379!2d-74.02989485034985!3f72.70478!4f0!5f0.7820865974627469" width="100%" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </article>
+
+        <!-- 4. Mi Finca Restaurante Paisa -->
+        <article class="aliado-map-card">
+          <div class="aliado-card-header">
+            <div class="aliado-title-group">
+              <h3 class="aliado-name">Mi Finca Restaurante Paisa</h3>
+              <p class="aliado-address">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pin-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                V. Sta. Cruz, La Aldea, Tenjo, Cundinamarca
+              </p>
+            </div>
+            <a href="https://www.instagram.com/mifincarestaurante/" target="_blank" rel="noopener noreferrer" class="aliado-ig-pill" aria-label="Instagram de Mi Finca">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@mifincarestaurante</span>
+            </a>
+          </div>
+          
+          <div class="aliado-map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2sco!4v1795296581838!5m2!1ses-419!2sco!6m8!1m7!1sqP8u5yacw7NUCoaZ3VBFVA!2m2!1d4.81475625389958!2d-74.13281839827158!3f58.726654!4f-1.2104499999999945!5f0.7820865974627469" width="100%" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </article>
+
+        <!-- 5. Mao Res Parrilla -->
+        <article class="aliado-map-card">
+          <div class="aliado-card-header">
+            <div class="aliado-title-group">
+              <h3 class="aliado-name">Mao Res Parrilla</h3>
+              <p class="aliado-address">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pin-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Cl 17 Sur #12C - 41, Polo, Bogotá
+              </p>
+            </div>
+            <a href="https://www.instagram.com/mao.res_parrilla/" target="_blank" rel="noopener noreferrer" class="aliado-ig-pill" aria-label="Instagram de Mao Res">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@mao.res_parrilla</span>
+            </a>
+          </div>
+          
+          <div class="aliado-map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2sco!4v1795296455520!5m2!1ses-419!2sco!6m8!1m7!1skTRzDqzlPAVYDWYZAmyspg!2m2!1d4.672606324829143!2d-74.06306496452267!3f284.78943!4f0!5f0.7820865974627469" width="100%" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </article>
+
+        <!-- 6. De la Loma Restaurante -->
+        <article class="aliado-map-card">
+          <div class="aliado-card-header">
+            <div class="aliado-title-group">
+              <h3 class="aliado-name">De la Loma Restaurante</h3>
+              <p class="aliado-address">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="pin-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Cl. 30 #5-16, La Macarena, Bogotá
+              </p>
+            </div>
+            <a href="https://www.instagram.com/delaloma__/" target="_blank" rel="noopener noreferrer" class="aliado-ig-pill" aria-label="Instagram de De la Loma">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@delaloma__</span>
+            </a>
+          </div>
+          
+          <div class="aliado-map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!3m2!1ses-419!2sco!4v1795296734069!5m2!1ses-419!2sco!6m8!1m7!1s8ZujBSEW42T7-43LKfgARA!2m2!1d4.615898881043872!2d-74.06678421595267!3f71.2199!4f6.4831999999999965!5f0.7820865974627469" width="100%" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Script interactivo con menú móvil -->
+  <script src="assets/js/app.js"></script>
+  <script src="chat/widget.js"></script>
+</body>
+</html>

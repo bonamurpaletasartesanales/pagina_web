@@ -1,0 +1,1325 @@
+/* ========================================================
+   BONAMÛR - HISTORIAS DE AMOR
+   Hoja de estilos CSS (styles.css)
+   Exacta al diseño original (Sección 1 Hero + Sección 2 Top)
+   ======================================================== */
+
+:root {
+  /* Paleta exacta del diseño */
+  --color-berry: #8E2C4C;           /* Color borgoña del botón Contáctanos y Conócenos */
+  --color-berry-hover: #751E39;     /* Hover oscuro */
+  --color-headline: #85314C;        /* Color del título 'CONVERTIMOS POSTRES EN PALETA' */
+  --color-hero-bg: #D4B5BE;         /* Fondo rosado/mauve del hero */
+  --color-sec2-bg: #FDFCF7;         /* Fondo blanco cálido / crema de la sección 2 */
+  --color-mint-btn: #BCE6D2;        /* Verde menta pastel del botón 'Ver todos los sabores' */
+  --color-mint-btn-hover: #AEE0C7;  /* Hover del botón menta */
+  --color-nav-text: #222222;        /* Color de los textos oscuros */
+  --color-white: #FFFFFF;
+  
+  /* Tipografías */
+  --font-headline: 'Fredoka', 'Montserrat', -apple-system, sans-serif;
+  --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Dimensiones */
+  --header-height: 85px;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  font-family: var(--font-body);
+  background-color: var(--color-sec2-bg);
+  color: var(--color-nav-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ========================================================
+   1. HEADER / BARRA SUPERIOR
+   ======================================================== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  height: var(--header-height);
+  background-color: var(--color-white);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.header-container {
+  max-width: 1320px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo-link {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo-img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Navegación central */
+.nav-menu {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.nav-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-nav-text);
+  transition: color 0.25s ease;
+  padding: 6px 0;
+  position: relative;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-berry);
+}
+
+/* Acción del Header: Espacio reservado para SVG */
+.header-action {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-svg-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.header-svg-slot svg {
+  width: auto;
+  height: 32px;
+  display: block;
+}
+
+.header-svg-slot:hover {
+  transform: scale(1.06);
+}
+
+/* Botón móvil */
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  width: 28px;
+  height: 20px;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 0;
+}
+
+.mobile-toggle span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: var(--color-nav-text);
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.mobile-toggle.active span:nth-child(1) {
+  transform: translateY(8.5px) rotate(45deg);
+}
+.mobile-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.mobile-toggle.active span:nth-child(3) {
+  transform: translateY(-8.5px) rotate(-45deg);
+}
+
+.mobile-menu {
+  display: none;
+  background-color: var(--color-white);
+  border-top: 1px solid #f2ecee;
+  padding: 20px 24px 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.mobile-menu.open {
+  display: block;
+}
+
+.mobile-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mobile-link {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--color-nav-text);
+  display: block;
+  padding: 6px 0;
+}
+
+.mobile-contact-btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+
+/* ========================================================
+   2. HERO PRINCIPAL
+   ======================================================== */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - var(--header-height));
+  min-height: 520px;
+  background-color: var(--color-hero-bg);
+  overflow: hidden;
+}
+
+.hero-bg-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-bg-layer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(40, 20, 25, 0.28) 0%, rgba(40, 20, 25, 0.08) 50%, transparent 100%);
+  pointer-events: none;
+}
+
+.hero-bg-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.hero-content-layer {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  pointer-events: none;
+}
+
+.hero-text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 580px;
+  pointer-events: auto;
+  margin-top: 30px;
+}
+
+.hero-title {
+  font-family: var(--font-headline);
+  font-size: clamp(2.3rem, 3.8vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  margin-bottom: 22px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+.hero-subtitle {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: #FFFFFF;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.btn-hero {
+  font-size: 1rem;
+  padding: 11px 32px;
+  box-shadow: 0 4px 14px rgba(142, 44, 76, 0.25);
+}
+
+
+/* ========================================================
+   3. SECCIÓN 2: LAS MÁS TOP (AL HACER SCROLL)
+   ======================================================== */
+.section-top {
+  width: 100%;
+  background-color: var(--color-sec2-bg);
+  padding: 45px 0 65px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+/* Fila de garabatos / iconos decorativos superiores */
+.doodles-row {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto 20px auto;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.doodle-icon {
+  height: 26px;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.95;
+  transition: transform 0.3s ease;
+}
+
+.doodle-icon:hover {
+  transform: rotate(15deg) scale(1.15);
+}
+
+/* Título: LAS MÁS TOP */
+.section-top-title {
+  font-family: var(--font-headline);
+  font-size: clamp(2.1rem, 3.4vw, 2.7rem);
+  font-weight: 700;
+  color: var(--color-nav-text);
+  letter-spacing: 1.5px;
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+/* Contenedor y Pista de Tarjetas de Paletas - Carrusel */
+.carousel-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 10px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.carousel-viewport {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 15px 5px 25px 5px;
+}
+
+.carousel-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+}
+
+.carousel-item {
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-item:hover {
+  transform: translateY(-8px) scale(1.04);
+}
+
+/* Círculos de Colores del Carrusel */
+.color-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: block;
+  flex-shrink: 0;
+  transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.35s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.carousel-item:hover .color-circle {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+.circle-menta {
+  background-color: #BCE6D2;
+}
+
+.circle-vino {
+  background-color: #8E2C4C;
+}
+
+.circle-rosa {
+  background-color: #DDB1BE;
+}
+
+/* Flechas del carrusel */
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-nav-text);
+  color: var(--color-nav-text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.carousel-arrow:hover {
+  background-color: var(--color-berry);
+  border-color: var(--color-berry);
+  color: var(--color-white);
+  transform: translateY(-50%) scale(1.08);
+  box-shadow: 0 6px 18px rgba(142, 44, 76, 0.3);
+}
+
+.carousel-arrow:active {
+  transform: translateY(-50%) scale(0.96);
+}
+
+.prev-arrow {
+  left: 10px;
+}
+
+.next-arrow {
+  right: 10px;
+}
+
+/* Botón inferior: Ver todos los sabores */
+.top-btn-wrapper {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-ver-sabores {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-mint-btn);
+  color: var(--color-nav-text);
+  border: 1.5px solid var(--color-nav-text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 10px 32px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.btn-ver-sabores:hover {
+  background-color: var(--color-mint-btn-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ========================================================
+   4. RESPONSIVE DESIGN (TABLETS Y MÓVILES)
+   ======================================================== */
+@media (max-width: 960px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .header-container {
+    padding: 0 24px;
+  }
+
+  .hero-content-layer {
+    padding: 0 24px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.9rem, 5.5vw, 2.7rem);
+  }
+
+  .carousel-wrapper {
+    padding: 10px 48px;
+  }
+
+  .color-circle {
+    width: 135px;
+    height: 135px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --header-height: 72px;
+  }
+
+  .header-container {
+    padding: 0 18px;
+  }
+
+  .logo-img {
+    height: 42px;
+  }
+
+  .header-action .btn-pill {
+    display: none;
+  }
+
+  .hero-section {
+    min-height: calc(100vh - var(--header-height));
+  }
+
+  .hero-content-layer {
+    padding: 0 18px;
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .hero-text-box {
+    margin-top: 0;
+  }
+
+  .hero-title {
+    font-size: 2.1rem;
+    margin-bottom: 18px;
+  }
+
+  .btn-hero {
+    padding: 10px 28px;
+  }
+
+  .doodles-row {
+    padding: 0 15px;
+  }
+
+  .doodle-icon {
+    height: 22px;
+  }
+
+  .section-top {
+    padding: 35px 0 50px 0;
+  }
+
+  .carousel-wrapper {
+    padding: 10px 38px;
+  }
+
+  .carousel-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .prev-arrow {
+    left: 2px;
+  }
+
+  .next-arrow {
+    right: 2px;
+  }
+
+  .color-circle {
+    width: 110px;
+    height: 110px;
+  }
+
+  .carousel-track {
+    gap: 20px;
+  }
+}
+
+
+/* ========================================================
+   5. SECCIÓN ¿QUIÉNES SOMOS? (BANNER CORTO) Y HOLA SOY JIMENA
+   ======================================================== */
+.about-section {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  min-height: 320px;
+  max-height: 420px;
+  background-color: var(--color-hero-bg);
+  overflow: hidden;
+}
+
+.about-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.about-bg::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0.12) 60%, transparent 100%);
+  pointer-events: none;
+}
+
+.about-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.about-text-box {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.about-title {
+  font-family: var(--font-headline);
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.4);
+}
+
+.about-text {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: #FFFFFF;
+  max-width: 500px;
+  line-height: 1.5;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* SECCIÓN: HOLA, SOY JIMENA */
+.jimena-section {
+  width: 100%;
+  background-color: var(--color-sec2-bg);
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.jimena-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 10px 20px 60px 20px;
+}
+
+.jimena-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.jimena-title {
+  font-family: var(--font-headline);
+  font-size: clamp(2rem, 3.2vw, 2.7rem);
+  font-weight: 700;
+  color: var(--color-nav-text);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.jimena-text {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #3e3839;
+  max-width: 520px;
+}
+
+.jimena-photo-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.jimena-photo {
+  width: 245px;
+  height: 245px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.jimena-photo:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.jimena-wave-wrapper {
+  width: 100%;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.jimena-wave-img {
+  width: 100%;
+  height: auto;
+  min-height: 30px;
+  max-height: 42px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 860px) {
+  .jimena-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+    padding-bottom: 45px;
+  }
+
+  .jimena-content {
+    align-items: center;
+  }
+
+  .jimena-photo {
+    width: 210px;
+    height: 210px;
+  }
+}
+
+
+/* ========================================================
+   6. SECCIÓN: NUESTRA HISTORIA CONTADA POR EL ESPECTADOR
+   ======================================================== */
+.espectador-section {
+  width: 100%;
+  background-color: var(--color-sec2-bg);
+  padding: 60px 0 95px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.espectador-container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.espectador-header {
+  text-align: center;
+  margin-bottom: 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.espectador-pretitle {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: #555555;
+  letter-spacing: 0.4px;
+  margin-bottom: 12px;
+}
+
+.espectador-logo-box {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 320px;
+}
+
+.espectador-logo-svg {
+  width: 100%;
+  max-width: 310px;
+  height: auto;
+  display: block;
+}
+
+.espectador-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+  font-weight: 800;
+  color: #111111;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.espectador-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+/* Columna Izquierda: Tarjeta / Resumen del artículo */
+.espectador-article-card {
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  border: none;
+}
+
+.espectador-border-line {
+  width: 4px;
+  background-color: #1A1A1A;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.espectador-card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.espectador-breadcrumb {
+  font-size: 0.72rem;
+  color: #888888;
+  margin-bottom: 8px;
+  font-family: var(--font-body);
+}
+
+.espectador-headline {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1A1A1A;
+  margin-bottom: 8px;
+}
+
+.espectador-summary {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #4A4A4A;
+  margin-bottom: 16px;
+}
+
+.espectador-img-wrapper {
+  width: 100%;
+  max-width: 320px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.espectador-photo {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Columna Derecha: Texto y Enlace */
+.espectador-description-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 15px;
+}
+
+.espectador-desc-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #3A3536;
+  margin-bottom: 35px;
+  max-width: 480px;
+}
+
+.espectador-cta-wrapper {
+  margin-top: 10px;
+}
+
+.espectador-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #78384A;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.25s ease;
+}
+
+.espectador-link .arrow {
+  display: inline-block;
+  font-size: 1.3rem;
+  transition: transform 0.25s ease;
+}
+
+.espectador-link:hover {
+  color: var(--color-berry);
+}
+
+.espectador-link:hover .arrow {
+  transform: translateX(6px);
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  .espectador-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .espectador-article-card {
+    max-width: 460px;
+    margin: 0 auto;
+  }
+
+  .espectador-description-col {
+    padding-top: 0;
+    text-align: center;
+    align-items: center;
+  }
+
+  .espectador-desc-text {
+    margin: 0 auto 25px auto;
+  }
+}
+
+
+/* ========================================================
+   7. SECCIÓN: CONOCE LA RUTA BONAMUR (ENCUÉNTRANOS / MAPA)
+   ======================================================== */
+.ruta-section {
+  width: 100%;
+  background-color: var(--color-sec2-bg);
+  padding: 80px 0 100px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.ruta-container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.ruta-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.ruta-title {
+  font-family: var(--font-headline);
+  font-size: clamp(2rem, 3.4vw, 2.7rem);
+  font-weight: 700;
+  color: var(--color-headline);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 24px;
+  line-height: 1.18;
+}
+
+.ruta-text {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #3e3839;
+  max-width: 520px;
+}
+
+.ruta-map-column {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.ruta-map-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 2px solid #B8ECD5;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  background-color: #EBF8F2;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.ruta-map-wrapper:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.09);
+}
+
+.ruta-map-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Contenedor interactivo de Google Maps (cuando el usuario active el iframe) */
+.ruta-map-embed {
+  width: 100%;
+  height: 320px;
+}
+
+.ruta-map-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 860px) {
+  .ruta-section {
+    padding: 60px 0 80px 0;
+  }
+
+  .ruta-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .ruta-content {
+    align-items: center;
+  }
+
+  .ruta-map-wrapper {
+    max-width: 460px;
+    margin: 0 auto;
+  }
+}
+
+
+/* ========================================================
+   8. SECCIÓN: ALIADOS (RESTAURANTES Y PUNTOS DE VENTA)
+   ======================================================== */
+.aliados-section {
+  width: 100%;
+  background-color: var(--color-sec2-bg);
+  padding: 50px 0 110px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.aliados-container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.aliados-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.aliados-title {
+  font-family: var(--font-headline);
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+  font-weight: 700;
+  color: var(--color-headline);
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.aliados-subtitle {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: #666666;
+}
+
+.aliados-maps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+}
+
+.aliado-map-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.aliado-map-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.aliado-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.aliado-title-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.aliado-name {
+  font-family: var(--font-headline);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a1617;
+  margin-bottom: 6px;
+  line-height: 1.25;
+}
+
+.aliado-address {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: #666666;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.4;
+}
+
+.aliado-address .pin-icon {
+  color: var(--color-berry);
+  flex-shrink: 0;
+}
+
+.aliado-ig-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #FAF4F6;
+  color: var(--color-headline);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(120, 56, 74, 0.15);
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+}
+
+.aliado-ig-pill:hover {
+  background-color: var(--color-headline);
+  color: #FFFFFF;
+}
+
+.aliado-map-frame {
+  width: 100%;
+  height: 290px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #E8E5E5;
+  background-color: #F5F5F5;
+}
+
+.aliado-map-frame iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@media (max-width: 860px) {
+  .aliados-maps-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .aliado-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+/* ========================================================
+   9. SECCIÓN: UN NEGOCIO FAMILIAR (QUIÉNES SOMOS)
+   ======================================================== */
+.familia-section {
+  width: 100%;
+  background-color: #E8AFC0;
+  overflow: hidden;
+}
+
+.familia-grid {
+  display: grid;
+  grid-template-columns: 65% 35%;
+  width: 100%;
+  height: 420px;
+  max-height: 440px;
+  align-items: stretch;
+}
+
+.familia-content-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 25px 40px;
+}
+
+.familia-content {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.familia-title {
+  font-family: var(--font-headline);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  line-height: 1.15;
+}
+
+.familia-text {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #2b2225;
+}
+
+.familia-text + .familia-text {
+  margin-top: 14px;
+}
+
+.familia-photo-box {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.familia-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 10%;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .familia-grid {
+    grid-template-columns: 1fr;
+    height: auto;
+    max-height: unset;
+  }
+
+  .familia-content-wrapper {
+    padding: 45px 24px;
+  }
+
+  .familia-content {
+    max-width: 480px;
+  }
+
+  .familia-photo-box {
+    height: 380px;
+  }
+}

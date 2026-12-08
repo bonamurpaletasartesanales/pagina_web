@@ -1,0 +1,373 @@
+/* ========================================================
+   WIDGET DE CHAT BONAMÛR
+   ======================================================== */
+.bonamur-chat-launcher {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 9998;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #8E2C4C;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 999px;
+  padding: 13px 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(142, 44, 76, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.bonamur-chat-launcher:hover {
+  background-color: #78384A;
+  transform: translateY(-2px);
+}
+
+.bonamur-chat-panel {
+  position: fixed;
+  right: 22px;
+  bottom: 84px;
+  z-index: 9999;
+  width: 370px;
+  max-width: calc(100vw - 24px);
+  height: 540px;
+  max-height: calc(100vh - 110px);
+  background-color: #FCF9F2;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(120, 56, 74, 0.16);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.bonamur-chat-panel.open {
+  display: flex;
+}
+
+.bonamur-chat-header {
+  background-color: #8E2C4C;
+  color: #FFFFFF;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.bonamur-chat-title-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.bonamur-chat-title {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  margin: 0;
+}
+
+.bonamur-chat-subtitle {
+  font-size: 0.72rem;
+  opacity: 0.9;
+}
+
+.bonamur-chat-close {
+  background: rgba(255, 255, 255, 0.16);
+  border: none;
+  color: #FFFFFF;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bonamur-chat-close:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.bonamur-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bonamur-msg {
+  max-width: 86%;
+  padding: 10px 13px;
+  border-radius: 14px;
+  font-size: 0.86rem;
+  line-height: 1.42;
+  white-space: pre-line;
+  word-wrap: break-word;
+}
+
+.bonamur-msg.bot {
+  align-self: flex-start;
+  background-color: #FFFFFF;
+  color: #2B2225;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom-left-radius: 4px;
+}
+
+.bonamur-msg.user {
+  align-self: flex-end;
+  background-color: #8E2C4C;
+  color: #FFFFFF;
+  border-bottom-right-radius: 4px;
+}
+
+.bonamur-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-self: flex-start;
+  max-width: 92%;
+}
+
+.bonamur-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: #FFFFFF;
+  color: #2B2225;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.bonamur-action-link:hover {
+  transform: translateY(-1px);
+  background-color: #F4EFE6;
+}
+
+.bonamur-action-link.whatsapp {
+  background-color: #25D366;
+  color: #FFFFFF;
+  border-color: #20BA5A;
+}
+
+.bonamur-action-link.maps {
+  border-color: #4285F4;
+  color: #1A56DB;
+}
+
+.bonamur-action-link.waze {
+  border-color: #33CCFF;
+  color: #0369A1;
+}
+
+.bonamur-flow-card {
+  display: none;
+  flex-direction: column;
+  gap: 7px;
+  padding: 11px 12px;
+  background-color: #FFFFFF;
+  border-top: 1px solid rgba(142, 44, 76, 0.18);
+  flex-shrink: 0;
+}
+
+.bonamur-flow-card.open {
+  display: flex;
+}
+
+.bonamur-flow-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #8E2C4C;
+  margin: 0;
+}
+
+.bonamur-flow-card select,
+.bonamur-flow-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 9px;
+  border: 1px solid #D8CFD2;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  background-color: #FFFFFF;
+}
+
+.bonamur-chips-bar {
+  padding: 8px 12px 6px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  background-color: #FAF6EC;
+  flex-shrink: 0;
+}
+
+.bonamur-chip {
+  background-color: #B8ECD5;
+  color: #1F2A26;
+  border: 1px solid rgba(31, 42, 38, 0.15);
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.bonamur-chip:hover {
+  background-color: #9CE1C2;
+  transform: translateY(-1px);
+}
+
+/* Barra fija SIEMPRE VISIBLE para escalamiento humano */
+.bonamur-human-bar {
+  padding: 8px 12px;
+  background-color: #FFFFFF;
+  border-top: 1px solid rgba(142, 44, 76, 0.15);
+  flex-shrink: 0;
+}
+
+.bonamur-human-btn {
+  width: 100%;
+  background-color: #FAF0F3;
+  color: #8E2C4C;
+  border: 1.5px solid #8E2C4C;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.bonamur-human-btn:hover {
+  background-color: #8E2C4C;
+  color: #FFFFFF;
+}
+
+/* Formulario inline de asesor */
+.bonamur-asesor-form {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: #FFFFFF;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+
+.bonamur-asesor-form.open {
+  display: flex;
+}
+
+.bonamur-asesor-form input,
+.bonamur-asesor-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #D8CFD2;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+}
+
+.bonamur-asesor-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.bonamur-asesor-submit {
+  flex: 1;
+  background-color: #8E2C4C;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.bonamur-asesor-cancel {
+  background-color: #EFEAE4;
+  color: #333333;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.bonamur-chat-input-row {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  background-color: #FFFFFF;
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
+  flex-shrink: 0;
+}
+
+.bonamur-chat-input {
+  flex: 1;
+  border: 1px solid #D8CFD2;
+  border-radius: 999px;
+  padding: 9px 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.84rem;
+  outline: none;
+}
+
+.bonamur-chat-input:focus {
+  border-color: #8E2C4C;
+}
+
+.bonamur-chat-send {
+  background-color: #8E2C4C;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 999px;
+  padding: 0 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .bonamur-chat-panel {
+    right: 10px;
+    left: 10px;
+    bottom: 76px;
+    width: auto;
+    max-width: none;
+    height: 75vh;
+  }
+
+  .bonamur-chat-launcher {
+    right: 14px;
+    bottom: 14px;
+    padding: 11px 16px;
+  }
+}

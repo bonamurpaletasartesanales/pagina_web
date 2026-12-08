@@ -1,0 +1,6 @@
+{
+  "model": "claude-haiku-4-5",
+  "maxTokens": 220,
+  "port": 3000,
+  "apiKeyFile": "NoBorrar/Api/Api SK antropic"
+}
